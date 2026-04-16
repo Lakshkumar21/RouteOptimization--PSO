@@ -1,0 +1,4 @@
+pso-dashboard/node_modules/
+pso-dashboard/dist/
+.DS_Store
+*.log
